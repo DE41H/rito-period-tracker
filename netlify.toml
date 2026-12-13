@@ -1,0 +1,6 @@
+# The Flutter app in this repo ships as a native (Android) build and is not
+# web-compatible (it relies on dart:ffi / dart:io via tflite_flutter). The
+# website is the static landing page in docs/, which needs no build step.
+[build]
+  publish = "docs"
+  command = ""
